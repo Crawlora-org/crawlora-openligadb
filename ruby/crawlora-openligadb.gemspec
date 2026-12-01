@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-openligadb"
   spec.version = Crawlora::Openligadb::VERSION
   spec.summary = "OpenLigaDB API client for Crawlora (22 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted OpenLigaDB API. Covers sports and league discovery, fixtures, match results, standings, scorers, and team match history across 22 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted OpenLigaDB API. Access sports and league discovery, fixtures, match results, standings, scorers, and team match history. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted OpenLigaDB API at `https://api.crawlora.net/api/v1`. It exposes 22 endpoints covering sports and league discovery, fixtures, match results, standings, scorers, and team match history; it does not call or scrape OpenLigaDB directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-ruby-pricing)
+
 ## Install
 
 ```ruby
