@@ -1,7 +1,7 @@
 {
   "name": "@crawlora-org/openligadb",
   "version": "0.1.0",
-  "description": "Crawlora OpenLigaDB API client with 22 endpoints for sports and league discovery, fixtures, match results, standings, scorers, and team match history",
+  "description": "JavaScript and TypeScript client for Crawlora's hosted OpenLigaDB API. Access sports and league discovery, fixtures, match results, standings, scorers, and team match history.",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-openligadb/issues" },
   "keywords": ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "openligadb", "openligadb-api", "openligadb-scraper", "openligadb-data", "openligadb-sports-league-discovery", "openligadb-fixtures", "openligadb-match-results", "openligadb-standings", "openligadb-scorers", "openligadb-team-match-history"],

@@ -2,6 +2,8 @@
 
 The official Java client for Crawlora's hosted OpenLigaDB API. It exposes 22 endpoints covering sports and league discovery, fixtures, match results, standings, scorers, and team match history. Requests use your `x-api-key`; the client does not connect to the upstream site directly.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-java-playground) · [Sign up](https://crawlora.net/signup?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-java-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-java-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-java-pricing)
+
 ## Install
 
 ```xml

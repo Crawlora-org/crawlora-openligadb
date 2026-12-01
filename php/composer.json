@@ -1,6 +1,6 @@
 {
   "name": "crawlora/openligadb",
-  "description": "Crawlora OpenLigaDB API client with 22 endpoints for sports and league discovery, fixtures, match results, standings, scorers, and team match history",
+  "description": "PHP client for Crawlora's hosted OpenLigaDB API. Access sports and league discovery, fixtures, match results, standings, scorers, and team match history.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -41,6 +41,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-openligadb",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=openligadb-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-openligadb/blob/main/php/README.md"
   }
 }
